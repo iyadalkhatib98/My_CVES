@@ -2,11 +2,9 @@
 
 # Security Advisories
 
-**Vulnerability research by Iyad Alkhatib ([@hack4_fun](https://hackerone.com/hack4_fun))**
+**Iyad Alkhatib ([@hack4_fun](https://hackerone.com/hack4_fun))**
 
 [![CVEs](https://img.shields.io/badge/CVEs-7-red?style=flat-square)](#advisories)
-[![Vendors](https://img.shields.io/badge/vendors-5-blue?style=flat-square)](#advisories)
-[![Disclosure](https://img.shields.io/badge/disclosure-coordinated-brightgreen?style=flat-square)](#disclosure-policy)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
 
 [![HackerOne](https://img.shields.io/badge/HackerOne-hack4__fun-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/hack4_fun)
@@ -14,8 +12,6 @@
 [![X](https://img.shields.io/badge/X-@hack4__fun-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/hack4_fun)
 
 </div>
-
-This repository holds the technical write-ups for the CVEs I found, alone or with other researchers. Each advisory gives the affected product and versions, the root cause, a minimal proof of concept, the impact and how to fix it. These pages are the references linked from the official CVE and NVD records.
 
 ## Advisories
 
@@ -29,30 +25,4 @@ This repository holds the technical write-ups for the CVEs I found, alone or wit
 | [CVE-2025-63952](CVE-2025-63952/) | Magewell Pro Convert 1.2.213 | CSRF – admin account creation | [CWE-352](https://cwe.mitre.org/data/definitions/352.html) | 5.7 Medium | 2025-11-24 |
 | [CVE-2025-11750](CVE-2025-11750/) | langgenius Dify 1.6.0 | User enumeration – login API | [CWE-203](https://cwe.mitre.org/data/definitions/203.html) | 5.3 Medium | 2025-10-22 |
 
-<sub>CVSS scores are the v3.1 base scores published on NVD. The vendors may have scored these differently.</sub>
-
-## Research focus
-
-- **Embedded and IoT web interfaces:** broadcast, audio-over-IP and video-encoding appliances
-- **Web application security:** injection, XSS, CSRF, authentication and authorization flaws
-- **AI / LLM platforms:** authentication logic and API exposure in LLM application frameworks
-
-## Repository layout
-
-```
-CVE-YYYY-NNNNN/
-├── README.md      # full advisory
-└── images/        # redacted evidence (where available)
-```
-
-## Disclosure policy
-
-Every issue here was reported to the vendor, or through a coordinated platform such as [huntr](https://huntr.com), before it was published. Proofs of concept are kept as small as possible (for example `alert()` payloads) and only show that the flaw exists. Network addresses, MAC addresses and other identifying details have been removed from all evidence.
-
-## Credits
-
-Some of these findings were joint work with **Mohamed Shahat** ([@shiky8](https://github.com/shiky8)). Credit is listed in each advisory.
-
-## Disclaimer
-
-This material is published for defensive and educational purposes, so that vendors, administrators and researchers can understand and fix these issues. Only test systems you own or have written permission to assess. The author accepts no liability for misuse.
+<sub>CVSS scores from NVD.</sub>
